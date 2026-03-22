@@ -1,0 +1,77 @@
+{
+    "name": "Trading Assistant - Mistral",
+    "nodes": [
+        {
+            "parameters": {
+                "httpMethod": "POST",
+                "path": "trading-assistant-mistral",
+                "options": {}
+            },
+            "name": "Webhook",
+            "type": "n8n-nodes-base.webhook",
+            "typeVersion": 1,
+            "position": [
+                460,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "model": "mistral",
+                "prompt": "={{ $json.body.prediction_data ? \"Analyze this stock data and provide a Buy/Sell/Hold recommendation with brief reasoning: Symbol: \" + $json.body.prediction_data.symbol + \", Price: \" + $json.body.prediction_data.price + \", RSI: \" + $json.body.prediction_data.rsi + \", Trend: \" + $json.body.prediction_data.trend : \"Please provide stock data.\" }}",
+                "options": {
+                    "temperature": 0.7
+                }
+            },
+            "name": "Ollama Mistral",
+            "type": "n8n-nodes-base.ollama",
+            "typeVersion": 1,
+            "position": [
+                680,
+                300
+            ],
+            "credentials": {
+                "ollamaApi": {
+                    "id": "1",
+                    "name": "Local Ollama"
+                }
+            }
+        },
+        {
+            "parameters": {
+                "jsCode": "return {\n  \"analysis\": $json.response,\n  \"model\": \"mistral\"\n};"
+            },
+            "name": "Format Response",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                900,
+                300
+            ]
+        }
+    ],
+    "connections": {
+        "Webhook": {
+            "main": [
+                [
+                    {
+                        "node": "Ollama Mistral",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Ollama Mistral": {
+            "main": [
+                [
+                    {
+                        "node": "Format Response",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    }
+}

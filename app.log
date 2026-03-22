@@ -1,0 +1,537 @@
+2026-01-27 15:05:57 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 15:05:57 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:05:58 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:05:58 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:05:58 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:05:58 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:05:58 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:06:23 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:17:26 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 15:17:26 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:17:27 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:17:27 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:17:27 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:17:27 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:17:27 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:17:47 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:20:44 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:03 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:05 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:07 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:08 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:23:12 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:23:13 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 15:23:13 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:23:13 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 15:23:13 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:23:13 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 15:33:20 [INFO] src.agents.prediction_agent: Modèle non trouvé pour GOOGL, démarrage de l'entraînement...
+2026-01-27 15:33:20 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 2y)
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Données téléchargées: 501 lignes
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Données nettoyées: 501 lignes restantes
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (481, 11)
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Données de référence sauvegardées: C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\data\GOOGL_reference.csv
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Préparation des données d'entraînement...
+2026-01-27 15:33:21 [INFO] src.agents.prediction_agent: Train: 336, Val: 42, Test: 43
+2026-01-27 15:33:24 [INFO] src.agents.prediction_agent: Entraînement terminé - MSE: 968.6640, MAE: 29.2326, R²: -10.2137
+2026-01-27 15:33:24 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 15:33:25 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 15:33:25 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:33:25 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 15:33:25 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:33:25 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:33:37 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 15:35:17 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 15:35:17 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:35:18 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 15:35:18 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:35:18 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 15:35:18 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:35:18 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 15:36:39 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 15:36:39 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 15:36:40 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 15:36:40 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 15:36:40 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 15:36:40 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 15:36:40 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 16:11:59 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 19:54:06 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 19:54:06 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 19:58:19 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 19:58:19 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 19:59:27 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 19:59:27 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 19:59:44 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 19:59:44 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 19:59:51 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 19:59:51 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:00:07 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:00:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:00:08 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:08 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:00:09 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:00:09 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:09 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:00:10 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:00:10 [ERROR] yfinance: Failed to get ticker 'GOOGL' reason: Expecting value: line 1 column 1 (char 0)
+2026-01-27 20:00:12 [ERROR] yfinance: Failed to get ticker 'GOOGL' reason: Expecting value: line 1 column 1 (char 0)
+2026-01-27 20:00:12 [ERROR] yfinance: $GOOGL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:12 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour GOOGL
+2026-01-27 20:00:16 [ERROR] yfinance: $GOOGL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:16 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour GOOGL
+2026-01-27 20:00:40 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:00:41 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:00:43 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:43 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:00:44 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:00:44 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:02:08 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 20:02:08 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 20:02:12 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 20:02:12 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:02:16 [ERROR] yfinance: $AAPL: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:02:16 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour AAPL
+2026-01-27 20:03:02 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 20:03:03 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 20:03:03 [ERROR] yfinance: Failed to get ticker 'TSLA' reason: Expecting value: line 1 column 1 (char 0)
+2026-01-27 20:03:04 [ERROR] yfinance: Failed to get ticker 'TSLA' reason: Expecting value: line 1 column 1 (char 0)
+2026-01-27 20:03:06 [ERROR] yfinance: $TSLA: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:03:06 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour TSLA
+2026-01-27 20:03:06 [ERROR] yfinance: $TSLA: possibly delisted; no price data found  (period=3mo)
+2026-01-27 20:03:06 [ERROR] src.agents.prediction_agent: Erreur lors du téléchargement: Aucune donnée trouvée pour TSLA
+2026-01-27 20:07:24 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 20:07:24 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 20:07:29 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 20:07:29 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:07:30 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:07:30 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:07:30 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:07:30 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:07:30 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:08:04 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:08:05 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:08:05 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:08:05 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:08:05 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:08:05 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:08:09 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:08:13 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 20:08:14 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:08:14 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:08:14 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:08:14 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:08:14 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:14:39 [INFO] src.agents.prediction_agent: Téléchargement des données pour BTC-USD (période: 3mo)
+2026-01-27 20:14:40 [INFO] src.agents.prediction_agent: Données téléchargées: 93 lignes
+2026-01-27 20:14:40 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:14:40 [INFO] src.agents.prediction_agent: Données nettoyées: 93 lignes restantes
+2026-01-27 20:14:40 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:14:40 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (73, 11)
+2026-01-27 20:14:48 [INFO] src.agents.prediction_agent: Téléchargement des données pour AMZN (période: 3mo)
+2026-01-27 20:14:49 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:14:49 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:14:49 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:14:49 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:14:49 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:14:52 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:14:56 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:16:23 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:24:43 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 20:24:43 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 20:24:49 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 20:24:49 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:24:50 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:24:50 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:24:50 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:24:50 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:24:50 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:24:50 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:24:54 [ERROR] src.agents.n8n_agent: Exception appel n8n: HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/trading-assistant (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F72A07E570>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:25:23 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:25:23 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:25:27 [ERROR] src.agents.n8n_agent: Exception appel n8n: HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/trading-assistant (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F72A22CB60>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:25:34 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:25:34 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:25:38 [ERROR] src.agents.n8n_agent: Exception appel n8n: HTTPConnectionPool(host='localhost', port=5678): Max retries exceeded with url: /webhook/trading-assistant (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001F72A254AD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-01-27 20:29:55 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 20:29:55 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 20:30:01 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 20:30:01 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:30:02 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:30:02 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:30:02 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:30:02 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:30:02 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:30:02 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:30:02 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:30:13 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:30:14 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:30:14 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 20:31:48 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:31:49 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:31:49 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:31:49 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:31:49 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:31:49 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:31:49 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:31:49 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:31:52 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:31:52 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:31:52 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:31:53 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 20:31:53 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant
+2026-01-27 20:31:53 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 20:42:20 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 20:42:21 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 20:42:21 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 20:42:21 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 20:42:21 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 20:42:21 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:40:29 [INFO] numexpr.utils: Note: NumExpr detected 16 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 8.
+2026-01-27 21:40:29 [INFO] numexpr.utils: NumExpr defaulting to 8 threads.
+2026-01-27 21:40:36 [INFO] src.agents.prediction_agent: Modèle chargé depuis C:\Users\DELL\OneDrive\Bureau\Projet_Trading_Assistant\Projet_Trading_Assistant\models\AAPL_lstm_model.pth
+2026-01-27 21:40:36 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 21:40:37 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:40:37 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:40:37 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:40:37 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:40:37 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:40:37 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:40:37 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:44:50 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:44:50 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:44:50 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:45:48 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:45:48 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:45:48 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:46:41 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 21:46:42 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:46:42 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:46:42 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:46:42 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:46:42 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:46:42 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:46:42 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:49:10 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 21:49:11 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:49:11 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:49:11 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:49:11 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:49:11 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:49:11 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:49:11 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:53:25 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 21:53:26 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:53:26 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:53:26 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:53:26 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:53:26 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:53:26 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:53:26 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:54:34 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 21:54:35 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:54:35 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:54:35 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:54:35 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:54:35 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:54:35 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:54:35 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Téléchargement des données pour GOOGL (période: 3mo)
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Données téléchargées: 63 lignes
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Données nettoyées: 63 lignes restantes
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 21:57:01 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (43, 11)
+2026-01-27 21:57:01 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 21:57:01 [ERROR] src.agents.n8n_agent: Erreur n8n: 404 - {"code":404,"message":"The requested webhook \"POST trading-assistant-ollama\" is not registered.","hint":"The workflow must be active for a production URL to run successfully. You can activate the workflow using the toggle in the top-right of the editor. Note that unlike test URL calls, production URL calls aren't shown on the canvas (only in the executions list)"}
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:00:13 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:00:13 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:00:24 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:00:25 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:00:25 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:00:25 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:00:25 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:00:25 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:00:25 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:04:07 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:04:07 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:04:27 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:04:28 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:04:28 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:04:28 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:04:28 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:04:28 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:04:28 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:08:31 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:08:31 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:08:37 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:08:37 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:10:25 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:10:26 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:10:26 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:10:26 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:10:26 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:10:26 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:10:26 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:12:59 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:13:00 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:13:00 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:13:00 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:13:00 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:13:00 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:13:00 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:40:27 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:40:28 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:40:28 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:40:28 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:40:28 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:40:28 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:40:28 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:54:56 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:54:56 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:55:08 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:55:08 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:57:54 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:57:55 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:57:55 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:57:55 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:57:55 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:57:55 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:57:55 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 22:58:08 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 22:58:08 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:00:47 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:00:48 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:00:48 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:00:48 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:00:48 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:00:48 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:00:48 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:00:56 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:00:56 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:02:27 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:02:27 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:02:47 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:02:47 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Téléchargement des données pour TSLA (période: 3mo)
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:03:26 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:03:27 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:07:52 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:07:52 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:09:08 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:09:09 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:09:09 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:09:09 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:09:09 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:09:09 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:09:09 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:17:04 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:17:05 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:17:05 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:17:05 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:17:05 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:17:05 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:17:05 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:17:58 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:17:59 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:17:59 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:17:59 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:17:59 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:17:59 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:17:59 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:18:43 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:18:44 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:18:44 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:18:44 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:18:44 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:18:44 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:18:44 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:25:29 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:25:29 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Téléchargement des données pour AAPL (période: 3mo)
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Données téléchargées: 62 lignes
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Nettoyage des données...
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Données nettoyées: 62 lignes restantes
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Ajout d'indicateurs techniques...
+2026-01-27 23:38:33 [INFO] src.agents.prediction_agent: Indicateurs ajoutés. Shape: (42, 11)
+2026-01-27 23:38:33 [INFO] src.agents.n8n_agent: Envoi des données vers n8n: http://localhost:5678/webhook/trading-assistant-ollama
